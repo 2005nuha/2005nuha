@@ -55,7 +55,7 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 
 [Explore my repositories](https://github.com/2005nuha?tab=repositories)
 
-## 05 · Automation Lab
+## 05 · [Automation Lab](automation-lab/README.md)
 
 | Workflow | Purpose |
 | --- | --- |
@@ -78,6 +78,10 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 ## 08 · GitHub Journey
 
 <div align="center">
+
+<img width="95%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=2005nuha&bg_color=101117&color=C6A8EF&line=AC8BD5&point=F1EAF9&area=true&area_color=211A2B&hide_border=true" />
+
+<img width="75%" alt="GitHub streak statistics" src="https://streak-stats.demolab.com?user=2005nuha&background=101117&border=211A2B&ring=AC8BD5&fire=C6A8EF&currStreakNum=F1EAF9&sideNums=F1EAF9&currStreakLabel=C6A8EF&sideLabels=C6A8EF&dates=AC8BD5" />
 
 [View contribution activity](https://github.com/2005nuha)
 
