@@ -1,16 +1,88 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**2005nuha/2005nuha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Approved pixel-art banner will be added as assets/banner.png once uploaded. -->
 
-Here are some ideas to get you started:
+# ✦ Nuha Alhaddad ✦
+**Android Developer | Automation**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&logo=linkedin&logoColor=C6A8EF)](https://www.linkedin.com/in/nuha-m-alhadad)
+
+✦ ─────────────────── ✦
+
+</div>
+
+## 01 · About Me
+
+```kotlin
+val nuha = Developer(
+    focus = "Native Android Development",
+    interests = listOf("Automation", "Intelligent Systems"),
+    buildingWith = listOf("Kotlin", "Jetpack Compose", "n8n"),
+    exploring = "AI Engineering"
+)
+```
+
+I build native Android applications and automate repetitive workflows, with an interest in thoughtful software design and practical problem-solving.
+
+## 02 · Tech Universe
+
+**Mobile Development**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-211A2B?style=flat-square&logo=kotlin&logoColor=C6A8EF) ![Java](https://img.shields.io/badge/Java-211A2B?style=flat-square) ![Android](https://img.shields.io/badge/Android-211A2B?style=flat-square&logo=android&logoColor=C6A8EF) ![Compose](https://img.shields.io/badge/Jetpack_Compose-211A2B?style=flat-square&logo=jetpackcompose&logoColor=C6A8EF) ![Retrofit](https://img.shields.io/badge/Retrofit-211A2B?style=flat-square) ![MVVM](https://img.shields.io/badge/MVVM-211A2B?style=flat-square)
+
+**Automation & Integration**
+
+![n8n](https://img.shields.io/badge/n8n-211A2B?style=flat-square&logo=n8n&logoColor=C6A8EF) ![Node-RED](https://img.shields.io/badge/Node--RED-211A2B?style=flat-square&logo=nodered&logoColor=C6A8EF) ![REST](https://img.shields.io/badge/REST_APIs-211A2B?style=flat-square) ![Webhooks](https://img.shields.io/badge/Webhooks-211A2B?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-211A2B?style=flat-square&logo=json&logoColor=C6A8EF)
+
+**Data & Tools**
+
+![SQL](https://img.shields.io/badge/SQL-211A2B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-211A2B?style=flat-square&logo=firebase&logoColor=C6A8EF) ![SQLite](https://img.shields.io/badge/SQLite-211A2B?style=flat-square&logo=sqlite&logoColor=C6A8EF) ![Git](https://img.shields.io/badge/Git-211A2B?style=flat-square&logo=git&logoColor=C6A8EF) ![GitHub](https://img.shields.io/badge/GitHub-211A2B?style=flat-square&logo=github&logoColor=C6A8EF)
+
+## 03 · Professional Journey
+
+**Android Developer Intern — TAQAT**  
+Contributed native Android features to B-Growth using Kotlin, Compose, authentication, navigation, state management and REST API integration.
+
+**Software Solutions Developer Intern — Anoon Solutions**  
+Designed five interconnected Notion databases and a KPI dashboard; organized records to support workflow and Telegram bot integration with the automation team.
+
+## 04 · Featured Android Projects
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| MIHRAB | Context-aware Android application | Kotlin · Compose · Sensors |
+| B-Growth | Collaborative small-business sales management application | Kotlin · Compose · Retrofit |
+
+[Explore my repositories](https://github.com/2005nuha?tab=repositories)
+
+## 05 · Automation Lab
+
+| Workflow | Purpose |
+| --- | --- |
+| Automated Applicant Screening & Ranking | Rule-based eligibility checks, scoring and ranking |
+| Medicine Price Comparison | Normalizes supplier listings and compares prices |
+| Telegram News Bot | News delivery workflow |
+
+## 06 · Achievement Unlocked
+
+> 🏆 **1st Place — Zoom Challenge Hackathon (2026)**  
+> Team leader, idea originator and presenter of Smart Campus Flow.
+
+## 07 · Selected Certifications
+
+- AI & Automation — Anoon Solutions
+- CodeMap 2026 — TAQAT
+- Advanced Git — DataCamp
+- Claude with the Anthropic API — Anthropic
+
+## 08 · GitHub Journey
+
+<div align="center">
+
+[View contribution activity](https://github.com/2005nuha)
+
+✦ ─────────────────── ✦
+
+*Stay curious. Keep building.*
+
+</div>
