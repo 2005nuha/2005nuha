@@ -2,7 +2,15 @@
 
 <img src="banner%20%281%29.png" width="100%" alt="Nuha Alhaddad — Android Developer and Automation Engineer" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&logo=linkedin&logoColor=C6A8EF)](https://www.linkedin.com/in/nuha-m-alhadad)
+<br><br>
+
+<a href="https://www.linkedin.com/in/nuha-m-alhadad"><img src="https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C6A8EF" alt="LinkedIn" /></a>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1200&amp;color=C6A8EF&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Android+Developer;Workflow+Automation;Exploring+AI+Engineering" alt="Android Developer, Workflow Automation, Exploring AI Engineering" />
+
+<br>
 
 ✦ ─────────────────── ✦
 
@@ -72,17 +80,7 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 - Advanced Git — DataCamp
 - Claude with the Anthropic API — Anthropic
 
-## 08 · GitHub Journey
-
-<div align="center">
-
-<img width="95%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=2005nuha&bg_color=101117&color=C6A8EF&line=AC8BD5&point=F1EAF9&area=true&area_color=211A2B&hide_border=true" />
-
-<img width="75%" alt="GitHub streak statistics" src="https://streak-stats.demolab.com?user=2005nuha&background=101117&border=211A2B&ring=AC8BD5&fire=C6A8EF&currStreakNum=F1EAF9&sideNums=F1EAF9&currStreakLabel=C6A8EF&sideLabels=C6A8EF&dates=AC8BD5" />
-
-</div>
-
-## 09 · Contribution Galaxy
+## 08 · Contribution Galaxy
 
 <div align="center">
 
