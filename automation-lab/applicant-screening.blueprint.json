@@ -1,0 +1,686 @@
+{
+  "name": "Applicant Screening and Ranking — structural blueprint",
+  "format": "portfolio-architecture-v1",
+  "note": "Non-executable diagram data. Original selection rules, personal field mappings, credentials, email destinations and integration settings intentionally omitted.",
+  "nodes": [
+    {
+      "id": "node-01",
+      "type": "n8n-nodes-base.manualTrigger",
+      "position": [
+        -1424,
+        -80
+      ]
+    },
+    {
+      "id": "node-02",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        -1728,
+        624
+      ]
+    },
+    {
+      "id": "node-03",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -592,
+        -96
+      ]
+    },
+    {
+      "id": "node-04",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        368
+      ]
+    },
+    {
+      "id": "node-05",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        528
+      ]
+    },
+    {
+      "id": "node-06",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        688
+      ]
+    },
+    {
+      "id": "node-07",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        848
+      ]
+    },
+    {
+      "id": "node-08",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        1008
+      ]
+    },
+    {
+      "id": "node-09",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -1344,
+        1184
+      ]
+    },
+    {
+      "id": "node-10",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        -688,
+        784
+      ]
+    },
+    {
+      "id": "node-11",
+      "type": "n8n-nodes-base.merge",
+      "position": [
+        -928,
+        736
+      ]
+    },
+    {
+      "id": "node-12",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -448,
+        704
+      ]
+    },
+    {
+      "id": "node-13",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        -448,
+        896
+      ]
+    },
+    {
+      "id": "node-14",
+      "type": "n8n-nodes-base.merge",
+      "position": [
+        -224,
+        768
+      ]
+    },
+    {
+      "id": "node-15",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        0,
+        768
+      ]
+    },
+    {
+      "id": "node-16",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        256,
+        624
+      ]
+    },
+    {
+      "id": "node-17",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        256,
+        816
+      ]
+    },
+    {
+      "id": "node-18",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        256,
+        1008
+      ]
+    },
+    {
+      "id": "node-19",
+      "type": "n8n-nodes-base.merge",
+      "position": [
+        560,
+        784
+      ]
+    },
+    {
+      "id": "node-20",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        784,
+        784
+      ]
+    },
+    {
+      "id": "node-21",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1008,
+        688
+      ]
+    },
+    {
+      "id": "node-22",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1008,
+        880
+      ]
+    },
+    {
+      "id": "node-23",
+      "type": "n8n-nodes-base.merge",
+      "position": [
+        1264,
+        800
+      ]
+    },
+    {
+      "id": "node-24",
+      "type": "n8n-nodes-base.switch",
+      "position": [
+        1488,
+        800
+      ]
+    },
+    {
+      "id": "node-25",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1712,
+        592
+      ]
+    },
+    {
+      "id": "node-26",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1728,
+        752
+      ]
+    },
+    {
+      "id": "node-27",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1728,
+        928
+      ]
+    },
+    {
+      "id": "node-28",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        1728,
+        1120
+      ]
+    },
+    {
+      "id": "node-29",
+      "type": "n8n-nodes-base.merge",
+      "position": [
+        2064,
+        816
+      ]
+    },
+    {
+      "id": "node-30",
+      "type": "n8n-nodes-base.set",
+      "position": [
+        2288,
+        848
+      ]
+    },
+    {
+      "id": "node-31",
+      "type": "n8n-nodes-base.if",
+      "position": [
+        -208,
+        -96
+      ]
+    },
+    {
+      "id": "node-32",
+      "type": "n8n-nodes-base.splitInBatches",
+      "position": [
+        512,
+        -112
+      ]
+    },
+    {
+      "id": "node-33",
+      "type": "n8n-nodes-base.googleSheets",
+      "position": [
+        960,
+        -16
+      ]
+    },
+    {
+      "id": "node-34",
+      "type": "n8n-nodes-base.if",
+      "position": [
+        -832,
+        -80
+      ]
+    },
+    {
+      "id": "node-35",
+      "type": "n8n-nodes-base.sort",
+      "position": [
+        64,
+        -112
+      ]
+    },
+    {
+      "id": "node-36",
+      "type": "n8n-nodes-base.limit",
+      "position": [
+        272,
+        -112
+      ]
+    },
+    {
+      "id": "node-37",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        -368,
+        -96
+      ]
+    },
+    {
+      "id": "node-38",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        -1040,
+        -80
+      ]
+    },
+    {
+      "id": "node-39",
+      "type": "n8n-nodes-base.googleSheets",
+      "position": [
+        -1216,
+        -80
+      ]
+    },
+    {
+      "id": "node-40",
+      "type": "n8n-nodes-base.gmail",
+      "position": [
+        736,
+        -112
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "node-01",
+      "to": "node-39",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-04",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-05",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-06",
+      "output": 2,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-07",
+      "output": 3,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-08",
+      "output": 4,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-02",
+      "to": "node-09",
+      "output": 5,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-03",
+      "to": "node-37",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-04",
+      "to": "node-11",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-05",
+      "to": "node-11",
+      "output": 0,
+      "input": 1,
+      "kind": "main"
+    },
+    {
+      "from": "node-06",
+      "to": "node-11",
+      "output": 0,
+      "input": 2,
+      "kind": "main"
+    },
+    {
+      "from": "node-07",
+      "to": "node-11",
+      "output": 0,
+      "input": 3,
+      "kind": "main"
+    },
+    {
+      "from": "node-08",
+      "to": "node-11",
+      "output": 0,
+      "input": 4,
+      "kind": "main"
+    },
+    {
+      "from": "node-09",
+      "to": "node-11",
+      "output": 0,
+      "input": 5,
+      "kind": "main"
+    },
+    {
+      "from": "node-10",
+      "to": "node-12",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-10",
+      "to": "node-13",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-11",
+      "to": "node-10",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-12",
+      "to": "node-14",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-13",
+      "to": "node-14",
+      "output": 0,
+      "input": 1,
+      "kind": "main"
+    },
+    {
+      "from": "node-14",
+      "to": "node-15",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-15",
+      "to": "node-16",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-15",
+      "to": "node-17",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-15",
+      "to": "node-18",
+      "output": 2,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-16",
+      "to": "node-19",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-17",
+      "to": "node-19",
+      "output": 0,
+      "input": 1,
+      "kind": "main"
+    },
+    {
+      "from": "node-18",
+      "to": "node-19",
+      "output": 0,
+      "input": 2,
+      "kind": "main"
+    },
+    {
+      "from": "node-19",
+      "to": "node-20",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-20",
+      "to": "node-21",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-20",
+      "to": "node-22",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-21",
+      "to": "node-23",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-22",
+      "to": "node-23",
+      "output": 0,
+      "input": 1,
+      "kind": "main"
+    },
+    {
+      "from": "node-23",
+      "to": "node-24",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-24",
+      "to": "node-25",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-24",
+      "to": "node-26",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-24",
+      "to": "node-27",
+      "output": 2,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-24",
+      "to": "node-28",
+      "output": 3,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-25",
+      "to": "node-29",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-26",
+      "to": "node-29",
+      "output": 0,
+      "input": 1,
+      "kind": "main"
+    },
+    {
+      "from": "node-27",
+      "to": "node-29",
+      "output": 0,
+      "input": 2,
+      "kind": "main"
+    },
+    {
+      "from": "node-28",
+      "to": "node-29",
+      "output": 0,
+      "input": 3,
+      "kind": "main"
+    },
+    {
+      "from": "node-29",
+      "to": "node-30",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-31",
+      "to": "node-35",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-32",
+      "to": "node-40",
+      "output": 1,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-33",
+      "to": "node-32",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-34",
+      "to": "node-03",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-35",
+      "to": "node-36",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-36",
+      "to": "node-32",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-37",
+      "to": "node-31",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-38",
+      "to": "node-34",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-39",
+      "to": "node-38",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    },
+    {
+      "from": "node-40",
+      "to": "node-33",
+      "output": 0,
+      "input": 0,
+      "kind": "main"
+    }
+  ]
+}
