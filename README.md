@@ -2,17 +2,12 @@
 
 <img src="banner%20%281%29.png" width="100%" alt="Nuha Alhaddad — Android Developer and Automation Engineer" />
 
-<br><br>
-
-<a href="https://www.linkedin.com/in/nuha-m-alhadad"><img src="https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C6A8EF" alt="LinkedIn" /></a>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1200&amp;color=C6A8EF&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Android+Developer;Workflow+Automation;Exploring+AI+Engineering" alt="Android Developer, Workflow Automation, Exploring AI Engineering" />
-
-<br>
-
-✦ ─────────────────── ✦
+<p>
+  <a href="https://www.linkedin.com/in/nuha-m-alhadad"><img src="https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C6A8EF" height="28" alt="LinkedIn" /></a>
+</p>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1200&amp;color=C6A8EF&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=32&amp;lines=Android+Developer;Workflow+Automation;Exploring+AI+Engineering" width="460" height="32" alt="Android Developer, Workflow Automation, Exploring AI Engineering" />
+</p>
 
 </div>
 
