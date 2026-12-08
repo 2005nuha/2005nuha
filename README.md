@@ -47,8 +47,8 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| MIHRAB | Context-aware Android application | Kotlin · Compose · Sensors |
-| B-Growth | Collaborative small-business sales management application | Kotlin · Compose · Retrofit |
+| [MIHRAB](https://github.com/2005nuha/Mihrab) | Context-aware Android application | Kotlin · Compose · Sensors |
+| [B-Growth](https://github.com/2005nuha/BGrowth) | Collaborative small-business sales management application | Kotlin · Compose · Retrofit |
 
 [Explore my repositories](https://github.com/2005nuha?tab=repositories)
 
@@ -56,9 +56,9 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 
 | Workflow | Purpose |
 | --- | --- |
-| Automated Applicant Screening & Ranking | Rule-based eligibility checks, scoring and ranking |
-| Medicine Price Comparison | Normalizes supplier listings and compares prices |
-| Telegram News Bot | News delivery workflow |
+| [Automated Applicant Screening & Ranking](automation-lab/applicant-screening.blueprint.json) | Rule-based eligibility checks, scoring and ranking |
+| [Medicine Price Comparison](automation-lab/medicine-price-comparison.template.json) | Normalizes supplier listings and compares prices |
+| [Telegram News Bot](automation-lab/telegram-news-bot.template.json) | News delivery workflow |
 
 ## 06 · Achievement Unlocked
 
