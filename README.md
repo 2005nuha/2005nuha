@@ -1,9 +1,6 @@
 <div align="center">
 
-<!-- Approved pixel-art banner will be added as assets/banner.png once uploaded. -->
-
-# ✦ Nuha Alhaddad ✦
-**Android Developer | Automation**
+<img src="banner%20%281%29.png" width="100%" alt="Nuha Alhaddad — Android Developer and Automation Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-211A2B?style=for-the-badge&logo=linkedin&logoColor=C6A8EF)](https://www.linkedin.com/in/nuha-m-alhadad)
 
