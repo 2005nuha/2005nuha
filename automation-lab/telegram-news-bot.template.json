@@ -1,0 +1,398 @@
+{
+  "name": "Telegram News Bot — public template",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        256,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "url": "https://t.me/s/REPLACE_WITH_PUBLIC_CHANNEL",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0"
+            },
+            {
+              "name": "Accept",
+              "value": "text/html,application/xhtml+xml"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          },
+          "pagination": {
+            "pagination": {
+              "paginationMode": "responseContainsNextURL",
+              "nextURL": "={{ (() => { const body = String($response.body || ''); const m = body.match(/href=\"([^\"]*\\/s\\/REPLACE_WITH_PUBLIC_CHANNEL\\?before=\\d+[^\"]*)\"/i); if (!m) return 'https://t.me/s/REPLACE_WITH_PUBLIC_CHANNEL'; const href = m[1].replace(/&amp;/g, '&'); return href.startsWith('http') ? href : `https://t.me${href}`; })() }}",
+              "paginationCompleteWhen": "other",
+              "completeExpression": "={{ !/href=\"[^\"]*\\/s\\/REPLACE_WITH_PUBLIC_CHANNEL\\?before=\\d+[^\"]*\"/i.test(String($response.body || '')) }}",
+              "limitPagesFetched": true,
+              "maxRequests": 10,
+              "requestInterval": 300
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        464,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {
+        "operation": "extractHtmlContent",
+        "extractionValues": {
+          "values": [
+            {
+              "key": "content",
+              "cssSelector": ".tgme_widget_message_text",
+              "returnArray": true
+            },
+            {
+              "key": "time",
+              "cssSelector": ".tgme_widget_message_date",
+              "returnArray": true
+            },
+            {
+              "key": "postId",
+              "cssSelector": ".tgme_widget_message",
+              "returnValue": "attribute",
+              "attribute": "data-post",
+              "returnArray": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.html",
+      "typeVersion": 1.2,
+      "position": [
+        688,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "HTML"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "content, time, postId",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        912,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "Split Out"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "894dd7ab-f2b7-46f6-9dd9-7620003040ae",
+              "leftValue": "={{ $json.content }}",
+              "rightValue": "وظيفة",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "28a2b2f4-8790-4668-8877-0c662a3377be",
+              "leftValue": "={{ $json.content }}",
+              "rightValue": "وظائف",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            },
+            {
+              "id": "7c2fcd01-dbae-4ac2-8996-f7e798e4c3af",
+              "leftValue": "={{ $json.content }}",
+              "rightValue": "راتب",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        1088,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000005",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
+        "chatId": "REPLACE_WITH_CHAT_ID",
+        "text": "=={{ $('Clean Message Text').item.json.content }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2448,
+        1680
+      ],
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "Send a text message"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "57d66a59-093c-4ecd-8224-7e725ee1e335",
+              "name": "content",
+              "value": "={{ $json.content }}",
+              "type": "string"
+            },
+            {
+              "id": "ac4e8835-c8dd-4781-ba33-8a924f8f1ca1",
+              "name": "time",
+              "value": "={{ $json.time }}",
+              "type": "string"
+            },
+            {
+              "id": "1309ab41-61f8-4711-88a6-a0f6c60e1f1f",
+              "name": "postId",
+              "value": "={{ $json.postId.split(\"/\")[1] }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1312,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000007",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "REPLACE_WITH_DATA_TABLE_ID"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [
+            "post_id"
+          ],
+          "schema": [
+            {
+              "id": "post_id",
+              "displayName": "post_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2208,
+        1696
+      ],
+      "id": "00000000-0000-4000-8000-000000000008",
+      "name": "Insert row"
+    },
+    {
+      "parameters": {
+        "operation": "rowNotExists",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "REPLACE_WITH_DATA_TABLE_ID"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "post_id",
+              "keyValue": "={{ $json.postId }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1936,
+        1680
+      ],
+      "id": "00000000-0000-4000-8000-000000000009",
+      "name": "If row does not exist"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Clean Telegram message text while preserving the core news content.\n// Mode: Run Once for All Items\n\nconst items = $input.all();\n\nfunction cleanMessage(value) {\n  const original = value == null ? '' : String(value);\n\n  let text = original\n    .replace(/\\u00A0/g, ' ')\n    .replace(/[\\u200B-\\u200D\\uFEFF]/g, '')\n    .replace(/\\r\\n?/g, '\\n');\n\n  // Remove inline URLs (Telegram/source/promo links are common boilerplate).\n  text = text\n    .replace(/https?:\\/\\/\\S+/gi, '')\n    .replace(/\\bwww\\.\\S+/gi, '');\n\n  const promoLinePatterns = [\n    /^\\s*(?:🔗|🌐|📲|📱)?\\s*(?:رابط\\s*(?:القناة|المجموعة|الخبر)|لينك\\s*(?:القناة|المجموعة))\\b/i,\n    /^\\s*(?:تابعونا|تابعنا|تابع\\s+القناة|للمتابعة|للمزيد|للمزيد\\s+من\\s+الأخبار)\\b/i,\n    /^\\s*(?:انضموا|انضم|اشتركوا|اشترك)\\b/i,\n    /^\\s*(?:قناتنا|قناة\\s+التليجرام|قناة\\s+التلغرام)\\b/i,\n    /^\\s*(?:المصدر)\\s*[:：-]?\\s*(?:t\\.me|@)?\\s*$/i,\n    /^\\s*@[\\w\\d_]+\\s*$/i,\n    /^\\s*(?:#\\S+\\s*){2,}$/i\n  ];\n\n  const lines = text\n    .split('\\n')\n    .map(line => line.replace(/[ \\t]+/g, ' ').trim())\n    .filter(line => {\n      if (!line) return true;\n      return !promoLinePatterns.some(rx => rx.test(line));\n    });\n\n  text = lines.join('\\n')\n    .replace(/[ \\t]+\\n/g, '\\n')\n    .replace(/\\n{3,}/g, '\\n\\n')\n    .replace(/^[\\s\\-–—|•·]+|[\\s\\-–—|•·]+$/g, '')\n    .trim();\n\n  // Never destroy a message completely because of aggressive cleanup.\n  return text || original.trim();\n}\n\nreturn items.map(item => ({\n  json: {\n    ...item.json,\n    content: cleanMessage(item.json.content)\n  },\n  pairedItem: item.pairedItem\n}));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1632,
+        1712
+      ],
+      "id": "00000000-0000-4000-8000-000000000010",
+      "name": "Clean Message Text"
+    }
+  ],
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request": {
+      "main": [
+        [
+          {
+            "node": "HTML",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTML": {
+      "main": [
+        [
+          {
+            "node": "Split Out",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Clean Message Text",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean Message Text": {
+      "main": [
+        [
+          {
+            "node": "If row does not exist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If row does not exist": {
+      "main": [
+        [
+          {
+            "node": "Insert row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert row": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
