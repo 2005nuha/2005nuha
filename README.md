@@ -15,9 +15,8 @@
 
 ```kotlin
 val nuha = Developer(
-    focus = "Native Android Development",
-    interests = listOf("Automation", "Intelligent Systems"),
-    buildingWith = listOf("Kotlin", "Jetpack Compose", "n8n"),
+    focus = listOf("Android Development", "Automation"),
+    tools = listOf("Kotlin", "Jetpack Compose", "n8n"),
     exploring = "AI Engineering"
 )
 ```
@@ -28,7 +27,7 @@ I build native Android applications and automate repetitive workflows, with an i
 
 **Mobile Development**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-211A2B?style=flat-square&logo=kotlin&logoColor=C6A8EF) ![Java](https://img.shields.io/badge/Java-211A2B?style=flat-square) ![Android](https://img.shields.io/badge/Android-211A2B?style=flat-square&logo=android&logoColor=C6A8EF) ![Compose](https://img.shields.io/badge/Jetpack_Compose-211A2B?style=flat-square&logo=jetpackcompose&logoColor=C6A8EF) ![Retrofit](https://img.shields.io/badge/Retrofit-211A2B?style=flat-square) ![MVVM](https://img.shields.io/badge/MVVM-211A2B?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-211A2B?style=flat-square&logo=kotlin&logoColor=C6A8EF) ![Java](https://img.shields.io/badge/Java-211A2B?style=flat-square) ![Android](https://img.shields.io/badge/Android-211A2B?style=flat-square&logo=android&logoColor=C6A8EF) ![Compose](https://img.shields.io/badge/Jetpack_Compose-211A2B?style=flat-square&logo=jetpackcompose&logoColor=C6A8EF) ![Retrofit](https://img.shields.io/badge/Retrofit-211A2B?style=flat-square) ![MVVM](https://img.shields.io/badge/MVVM-211A2B?style=flat-square) ![XML](https://img.shields.io/badge/XML-211A2B?style=flat-square)
 
 **Automation & Integration**
 
@@ -36,37 +35,38 @@ I build native Android applications and automate repetitive workflows, with an i
 
 **Data & Tools**
 
-![SQL](https://img.shields.io/badge/SQL-211A2B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-211A2B?style=flat-square&logo=firebase&logoColor=C6A8EF) ![SQLite](https://img.shields.io/badge/SQLite-211A2B?style=flat-square&logo=sqlite&logoColor=C6A8EF) ![Git](https://img.shields.io/badge/Git-211A2B?style=flat-square&logo=git&logoColor=C6A8EF) ![GitHub](https://img.shields.io/badge/GitHub-211A2B?style=flat-square&logo=github&logoColor=C6A8EF)
+![SQL](https://img.shields.io/badge/SQL-211A2B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-211A2B?style=flat-square&logo=firebase&logoColor=C6A8EF) ![SQLite](https://img.shields.io/badge/SQLite-211A2B?style=flat-square&logo=sqlite&logoColor=C6A8EF) ![Git](https://img.shields.io/badge/Git-211A2B?style=flat-square&logo=git&logoColor=C6A8EF) ![GitHub](https://img.shields.io/badge/GitHub-211A2B?style=flat-square&logo=github&logoColor=C6A8EF) ![Notion](https://img.shields.io/badge/Notion-211A2B?style=flat-square&logo=notion&logoColor=C6A8EF) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-211A2B?style=flat-square&logo=googlesheets&logoColor=C6A8EF) ![JavaScript](https://img.shields.io/badge/JavaScript-211A2B?style=flat-square&logo=javascript&logoColor=C6A8EF)
 
 ## 03 · Professional Journey
 
 **Android Developer Intern — TAQAT**  
-Contributed native Android features to B-Growth using Kotlin, Compose, authentication, navigation, state management and REST API integration.
+Developed Kotlin and Compose features for B-Growth, including authentication, navigation, state management and API integration.
 
 **Software Solutions Developer Intern — Anoon Solutions**  
-Designed five interconnected Notion databases and a KPI dashboard; organized records to support workflow and Telegram bot integration with the automation team.
+Designed **5 interconnected Notion databases** and a KPI dashboard; supported n8n and Telegram integration with the automation team.
 
 ## 04 · Featured Android Projects
 
-| Project | Focus | Stack |
-| --- | --- | --- |
-| [MIHRAB](https://github.com/2005nuha/Mihrab) | Context-aware Android application | Kotlin · Compose · Sensors |
-| [B-Growth](https://github.com/2005nuha/BGrowth) | Collaborative small-business sales management application | Kotlin · Compose · Retrofit |
+<div align="center">
 
-[Explore my repositories](https://github.com/2005nuha?tab=repositories)
+<a href="https://github.com/2005nuha/Mihrab"><img src="assets/mihrab-card.svg" width="48%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" /></a>
+<a href="https://github.com/2005nuha/BGrowth"><img src="assets/bgrowth-card.svg" width="48%" alt="B-Growth — Collaborative sales management app using Kotlin, Compose and Retrofit" /></a>
+
+</div>
 
 ## 05 · [Automation Lab](automation-lab/README.md)
 
-| Workflow | Purpose |
-| --- | --- |
-| [Automated Applicant Screening & Ranking](automation-lab/applicant-screening.blueprint.json) | Rule-based eligibility checks, scoring and ranking |
-| [Medicine Price Comparison](automation-lab/medicine-price-comparison.template.json) | Normalizes supplier listings and compares prices |
-| [Telegram News Bot](automation-lab/telegram-news-bot.template.json) | News delivery workflow |
+| Workflow | Focus | Portfolio |
+| --- | --- | --- |
+| Applicant Screening & Ranking | Rule-based scoring and ranking | [Architecture](automation-lab/applicant-screening.blueprint.json) |
+| Medicine Price Comparison | Data normalization and comparison | [Template](automation-lab/medicine-price-comparison.template.json) |
+| Telegram News Bot | Automated news delivery | [Template](automation-lab/telegram-news-bot.template.json) |
 
 ## 06 · Achievement Unlocked
 
-> 🏆 **1st Place — Zoom Challenge Hackathon (2026)**  
-> Team leader, idea originator and presenter of Smart Campus Flow.
+<img src="assets/achievement.svg" width="100%" alt="First place, Zoom Challenge Hackathon 2026 — Smart Campus Flow" />
+
+Team leader, idea originator and presenter of Smart Campus Flow.
 
 ## 07 · Selected Certifications
 
@@ -83,8 +83,6 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 
 [View contribution activity](https://github.com/2005nuha)
 
-✦ ─────────────────── ✦
-
-*Stay curious. Keep building.*
+<img src="assets/galaxy-footer.svg" width="100%" alt="Stay curious. Keep building." />
 
 </div>
