@@ -83,6 +83,14 @@ Designed five interconnected Notion databases and a KPI dashboard; organized rec
 
 <img width="75%" alt="GitHub streak statistics" src="https://streak-stats.demolab.com?user=2005nuha&background=101117&border=211A2B&ring=AC8BD5&fire=C6A8EF&currStreakNum=F1EAF9&sideNums=F1EAF9&currStreakLabel=C6A8EF&sideLabels=C6A8EF&dates=AC8BD5" />
 
+</div>
+
+## 09 · Contribution Galaxy
+
+<div align="center">
+
+<img width="100%" src="assets/galaxy-snake.svg" alt="Animated GitHub contribution calendar in lavender" />
+
 [View contribution activity](https://github.com/2005nuha)
 
 ✦ ─────────────────── ✦
