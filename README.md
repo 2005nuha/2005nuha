@@ -49,31 +49,14 @@ Designed **5 interconnected Notion databases** and a KPI dashboard; supported n8
 
 ## 04 · Featured Projects
 
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/2005nuha/Mihrab">
-        <img src="assets/mihrab-card.svg" width="100%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/2005nuha/BGrowth">
-        <img src="assets/bgrowth-card.svg" width="100%" alt="B-Growth — Business management app using Kotlin, Compose and Retrofit" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/2005nuha/NEXSIM">
-        <img src="assets/nexsim-card.svg" width="62%" alt="NEXSIM — Context-aware IoT eSIM platform using Node-RED, SQLite and FlowFuse" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <a href="https://github.com/2005nuha/Mihrab"><img src="assets/mihrab-card.svg" width="46%" alt="MIHRAB — Android and sensors" /></a>
+  &nbsp;
+  <a href="https://github.com/2005nuha/BGrowth"><img src="assets/bgrowth-card.svg" width="46%" alt="B-Growth — Business management" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/2005nuha/NEXSIM"><img src="assets/nexsim-card.svg" width="46%" alt="NEXSIM — IoT eSIM platform" /></a>
+</p>
 
 ## 05 · [Automation Lab](automation-lab/README.md)
 
