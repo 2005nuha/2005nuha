@@ -46,13 +46,32 @@ Developed Kotlin and Compose features for B-Growth, including authentication, na
 **Anoon Solutions · Software Solutions Developer Intern**  
 Designed **5 interconnected Notion databases** and a KPI dashboard; supported n8n and Telegram integration with the automation team.
 
+
 ## 04 · Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/2005nuha/Mihrab"><img src="assets/mihrab-card.svg" width="32%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" /></a>
-<a href="https://github.com/2005nuha/BGrowth"><img src="assets/bgrowth-card.svg" width="32%" alt="B-Growth — Collaborative sales management app using Kotlin, Compose and Retrofit" /></a>
-<a href="https://github.com/2005nuha/NEXSIM"><img src="assets/nexsim-card.svg" width="32%" alt="NEXSIM — Context-aware virtual eSIM and IoT connectivity simulation using Node-RED, SQLite and FlowFuse Dashboard" /></a>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/2005nuha/Mihrab">
+        <img src="assets/mihrab-card.svg" width="100%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/2005nuha/BGrowth">
+        <img src="assets/bgrowth-card.svg" width="100%" alt="B-Growth — Business management app using Kotlin, Compose and Retrofit" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/2005nuha/NEXSIM">
+        <img src="assets/nexsim-card.svg" width="62%" alt="NEXSIM — Context-aware IoT eSIM platform using Node-RED, SQLite and FlowFuse" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
