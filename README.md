@@ -29,9 +29,9 @@ I build native Android applications and automate repetitive workflows, with an i
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-211A2B?style=flat-square&logo=kotlin&logoColor=C6A8EF) ![Java](https://img.shields.io/badge/Java-211A2B?style=flat-square) ![Android](https://img.shields.io/badge/Android-211A2B?style=flat-square&logo=android&logoColor=C6A8EF) ![Compose](https://img.shields.io/badge/Jetpack_Compose-211A2B?style=flat-square&logo=jetpackcompose&logoColor=C6A8EF) ![Retrofit](https://img.shields.io/badge/Retrofit-211A2B?style=flat-square) ![MVVM](https://img.shields.io/badge/MVVM-211A2B?style=flat-square) ![XML](https://img.shields.io/badge/XML-211A2B?style=flat-square)
 
-**Automation & Integration**
+**Automation, IoT & Integration**
 
-![n8n](https://img.shields.io/badge/n8n-211A2B?style=flat-square&logo=n8n&logoColor=C6A8EF) ![Node-RED](https://img.shields.io/badge/Node--RED-211A2B?style=flat-square&logo=nodered&logoColor=C6A8EF) ![REST](https://img.shields.io/badge/REST_APIs-211A2B?style=flat-square) ![Webhooks](https://img.shields.io/badge/Webhooks-211A2B?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-211A2B?style=flat-square&logo=json&logoColor=C6A8EF)
+![n8n](https://img.shields.io/badge/n8n-211A2B?style=flat-square&logo=n8n&logoColor=C6A8EF) ![Node-RED](https://img.shields.io/badge/Node--RED-211A2B?style=flat-square&logo=nodered&logoColor=C6A8EF) ![IoT](https://img.shields.io/badge/IoT-211A2B?style=flat-square) ![FlowFuse](https://img.shields.io/badge/FlowFuse_Dashboard-211A2B?style=flat-square) ![REST](https://img.shields.io/badge/REST_APIs-211A2B?style=flat-square) ![Webhooks](https://img.shields.io/badge/Webhooks-211A2B?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-211A2B?style=flat-square&logo=json&logoColor=C6A8EF)
 
 **Data & Tools**
 
@@ -45,12 +45,13 @@ Developed Kotlin and Compose features for B-Growth, including authentication, na
 **Software Solutions Developer Intern — Anoon Solutions**  
 Designed **5 interconnected Notion databases** and a KPI dashboard; supported n8n and Telegram integration with the automation team.
 
-## 04 · Featured Android Projects
+## 04 · Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/2005nuha/Mihrab"><img src="assets/mihrab-card.svg" width="48%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" /></a>
-<a href="https://github.com/2005nuha/BGrowth"><img src="assets/bgrowth-card.svg" width="48%" alt="B-Growth — Collaborative sales management app using Kotlin, Compose and Retrofit" /></a>
+<a href="https://github.com/2005nuha/Mihrab"><img src="assets/mihrab-card.svg" width="32%" alt="MIHRAB — Context-aware Android app using Kotlin, Compose and sensors" /></a>
+<a href="https://github.com/2005nuha/BGrowth"><img src="assets/bgrowth-card.svg" width="32%" alt="B-Growth — Collaborative sales management app using Kotlin, Compose and Retrofit" /></a>
+<a href="https://github.com/2005nuha/NEXSIM"><img src="assets/nexsim-card.svg" width="32%" alt="NEXSIM — Context-aware virtual eSIM and IoT connectivity simulation using Node-RED, SQLite and FlowFuse Dashboard" /></a>
 
 </div>
 
